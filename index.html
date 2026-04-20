@@ -12,14 +12,14 @@
     />
     <style>
       :root {
-        --bg: #f7f3eb;
-        --ink: #1b1b1b;
-        --card: rgba(255, 255, 255, 0.66);
-        --brand: #0f766e;
+        --bg: #0b1020;
+        --ink: #e5ebff;
+        --card: rgba(15, 23, 42, 0.72);
+        --brand: #22d3ee;
         --accent: #f59e0b;
-        --muted: #5b6470;
+        --muted: #9aa8c7;
         --radius: 22px;
-        --shadow: 0 18px 50px rgba(15, 118, 110, 0.18);
+        --shadow: 0 18px 50px rgba(10, 16, 34, 0.48);
       }
 
       * {
@@ -34,17 +34,17 @@
         background:
           radial-gradient(
             circle at 12% 20%,
-            rgba(245, 158, 11, 0.35),
+            rgba(34, 211, 238, 0.2),
             transparent 36%
           ),
           radial-gradient(
             circle at 86% 10%,
-            rgba(15, 118, 110, 0.24),
+            rgba(45, 212, 191, 0.2),
             transparent 30%
           ),
           radial-gradient(
             circle at 75% 80%,
-            rgba(250, 204, 21, 0.22),
+            rgba(245, 158, 11, 0.18),
             transparent 38%
           ),
           var(--bg);
@@ -60,13 +60,13 @@
           linear-gradient(
             120deg,
             transparent 45%,
-            rgba(0, 0, 0, 0.08) 50%,
+            rgba(255, 255, 255, 0.08) 50%,
             transparent 55%
           ),
           linear-gradient(
             300deg,
             transparent 40%,
-            rgba(0, 0, 0, 0.05) 50%,
+            rgba(255, 255, 255, 0.05) 50%,
             transparent 60%
           );
         background-size:
@@ -117,9 +117,9 @@
         display: grid;
         place-content: center;
         font-weight: 800;
-        color: #fff;
-        background: linear-gradient(135deg, var(--brand), #14b8a6);
-        box-shadow: 0 10px 24px rgba(20, 184, 166, 0.35);
+        color: #03101a;
+        background: linear-gradient(135deg, var(--brand), #67e8f9);
+        box-shadow: 0 10px 24px rgba(34, 211, 238, 0.35);
       }
 
       .nav-btn {
@@ -127,8 +127,8 @@
         border-radius: 999px;
         padding: 0.7rem 1.1rem;
         font-weight: 700;
-        color: var(--ink);
-        background: rgba(255, 255, 255, 0.78);
+        color: #dbe7ff;
+        background: rgba(30, 41, 59, 0.8);
         backdrop-filter: blur(8px);
         cursor: pointer;
         transition:
@@ -138,7 +138,7 @@
 
       .nav-btn:hover {
         transform: translateY(-2px);
-        box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+        box-shadow: 0 10px 22px rgba(2, 6, 23, 0.5);
       }
 
       .hero {
@@ -152,7 +152,7 @@
       .card {
         border-radius: var(--radius);
         background: var(--card);
-        border: 1px solid rgba(255, 255, 255, 0.72);
+        border: 1px solid rgba(148, 163, 184, 0.22);
         backdrop-filter: blur(12px);
         box-shadow: var(--shadow);
       }
@@ -171,7 +171,7 @@
         font-weight: 800;
         padding: 0.4rem 0.65rem;
         border-radius: 999px;
-        background: rgba(15, 118, 110, 0.12);
+        background: rgba(34, 211, 238, 0.14);
       }
 
       h1 {
@@ -210,15 +210,15 @@
       }
 
       .btn.primary {
-        color: #fff;
-        background: linear-gradient(135deg, #0f766e, #14b8a6);
-        box-shadow: 0 12px 28px rgba(20, 184, 166, 0.36);
+        color: #03101a;
+        background: linear-gradient(135deg, #22d3ee, #2dd4bf);
+        box-shadow: 0 12px 28px rgba(45, 212, 191, 0.32);
       }
 
       .btn.secondary {
-        color: var(--ink);
-        background: rgba(255, 255, 255, 0.9);
-        border: 1px solid rgba(0, 0, 0, 0.06);
+        color: #dbe7ff;
+        background: rgba(30, 41, 59, 0.88);
+        border: 1px solid rgba(148, 163, 184, 0.24);
       }
 
       .btn:hover {
@@ -240,9 +240,9 @@
 
       .stat {
         padding: 1rem;
-        background: #fff;
+        background: rgba(15, 23, 42, 0.92);
         border-radius: 16px;
-        border: 1px solid rgba(0, 0, 0, 0.06);
+        border: 1px solid rgba(148, 163, 184, 0.2);
         text-align: center;
       }
 
@@ -265,9 +265,9 @@
         display: flex;
         gap: 0.8rem;
         align-items: flex-start;
-        background: rgba(255, 255, 255, 0.95);
+        background: rgba(15, 23, 42, 0.9);
         border-radius: 16px;
-        border: 1px solid rgba(0, 0, 0, 0.06);
+        border: 1px solid rgba(148, 163, 184, 0.2);
       }
 
       .dot {
@@ -296,7 +296,7 @@
         margin-top: 1rem;
         text-align: center;
         font-size: 0.93rem;
-        color: #3f4a57;
+        color: #b6c2de;
         font-weight: 600;
         animation: rise 820ms ease 380ms both;
       }
